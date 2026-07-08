@@ -1,0 +1,61 @@
+.quantityControls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btnQty {
+  width: 32px;
+  height: 32px;
+
+  border: none;
+  border-radius: 6px;
+
+  background-color: #1f1f1f;
+  color: white;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.btnQty:hover:not(:disabled) {
+  background-color: #4c8bf5;
+}
+
+.btnQty:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ACCIONES POR ITEM (subtotal + eliminar) */
+
+.itemAcciones {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.btnRemove {
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 6px;
+
+  background-color: #1f1f1f;
+  color: #ff6b6b;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.btnRemove:hover {
+  background-color: #ff3c5a;
+  color: white;
+}

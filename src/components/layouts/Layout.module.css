@@ -1,0 +1,19 @@
+.mainWrapper {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  background-color: #0d0e10;
+}
+
+.content {
+  flex: 1;
+
+  width: 100%;
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  padding: 2rem;
+}

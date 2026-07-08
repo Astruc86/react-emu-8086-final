@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Intel Core i5-14600K",
+    "precio": 420000,
+    "stock": 8,
+    "emoji": "🧠",
+    "descripcion": "Procesador Intel de 14va generación ideal para gaming y multitarea."
+  },
+  {
+    "id": 2,
+    "nombre": "AMD Ryzen 5 7600X",
+    "precio": 390000,
+    "stock": 6,
+    "emoji": "⚙️",
+    "descripcion": "Excelente rendimiento para gaming competitivo y productividad."
+  },
+  {
+    "id": 3,
+    "nombre": "Intel Core i7-14700K",
+    "precio": 670000,
+    "stock": 4,
+    "emoji": "🔥",
+    "descripcion": "Procesador de alto rendimiento para edición y gaming extremo."
+  },
+  {
+    "id": 4,
+    "nombre": "AMD Ryzen 7 7800X3D",
+    "precio": 720000,
+    "stock": 5,
+    "emoji": "🚀",
+    "descripcion": "Uno de los mejores procesadores gaming del mercado."
+  },
+  {
+    "id": 5,
+    "nombre": "Intel Core i9-14900K",
+    "precio": 980000,
+    "stock": 2,
+    "emoji": "💻",
+    "descripcion": "Máximo rendimiento para workstations y gaming premium."
+  },
+  {
+    "id": 6,
+    "nombre": "AMD Ryzen 9 7950X",
+    "precio": 1100000,
+    "stock": 3,
+    "emoji": "⚡",
+    "descripcion": "Procesador tope de gama para tareas pesadas y renderizado."
+  }
+]

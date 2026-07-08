@@ -1,0 +1,186 @@
+.navContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 1rem 2rem;
+
+  border-bottom: 1px solid #3a3a3a;
+}
+
+/* LOGO */
+
+.logo {
+  color: #ffffff;
+  text-decoration: none;
+
+  font-size: 1.4rem;
+  font-weight: bold;
+
+  transition: 0.2s;
+}
+
+.logo:hover {
+  color: #8ab4ff;
+}
+
+/* BOTON HAMBURGUESA (oculto en desktop) */
+
+.hamburguesa {
+  display: none;
+
+  background: none;
+  border: none;
+
+  color: white;
+  cursor: pointer;
+
+  padding: 0.25rem;
+  align-items: center;
+  justify-content: center;
+}
+
+/* LINKS */
+
+.navList {
+  display: flex;
+  align-items: center;
+
+  gap: 2rem;
+
+  list-style: none;
+
+  padding: 0;
+  margin: 0;
+}
+
+.navLink {
+  color: #e7e8ea;
+
+  font-size: 1rem;
+  font-weight: 500;
+
+  text-decoration: none;
+
+  transition: 0.2s;
+}
+
+.navLink:hover {
+  color: #8ab4ff;
+}
+
+/* CARRITO */
+
+.cart {
+  position: relative;
+
+  color: white;
+  text-decoration: none;
+
+  font-size: 1.5rem;
+
+  transition: 0.2s;
+}
+
+.cart:hover {
+  transform: scale(1.05);
+}
+
+.cartCount {
+  position: absolute;
+
+  top: -10px;
+  right: -12px;
+
+  background-color: #4c8bf5;
+
+  color: white;
+
+  width: 22px;
+  height: 22px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+/* SESION (usuario logueado) */
+
+.sesionItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.saludo {
+  color: #a0a0a8;
+  font-size: 0.9rem;
+}
+
+.btnLogout {
+  background: none;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+
+  color: #ff6b6b;
+  font-size: 0.85rem;
+  font-family: inherit;
+
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.btnLogout:hover {
+  background-color: rgba(255, 60, 90, 0.1);
+  border-color: #ff3c5a;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .navContainer {
+    flex-wrap: wrap;
+  }
+
+  /* orden visual: logo | hamburguesa | carrito | links (colapsable) */
+  .logo {
+    order: 1;
+  }
+
+  .hamburguesa {
+    display: flex;
+    order: 2;
+  }
+
+  .cart {
+    order: 3;
+  }
+
+  .navList {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+
+    width: 100%;
+    order: 4;
+
+    gap: 1rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+
+    border-top: 1px solid #3a3a3a;
+  }
+
+  .navListAbierto {
+    display: flex;
+  }
+
+}
