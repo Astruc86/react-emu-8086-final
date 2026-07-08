@@ -15,6 +15,11 @@ const BarraBusqueda = () => {
     }
   };
 
+  const limpiarBusqueda = () => {
+    setBusqueda("");
+    navigate("/");
+  };
+
   return (
     <form className={styles.formContainer} onSubmit={(evento) => evento.preventDefault()}>
       <div className={styles.relativeWrapper}>
@@ -36,6 +41,7 @@ const BarraBusqueda = () => {
             />
           </svg>
         </div>
+
         <input
           type="search"
           id="search"
@@ -44,6 +50,18 @@ const BarraBusqueda = () => {
           value={busqueda}
           onChange={manejarBusqueda}
         />
+
+        {busqueda && (
+          <button
+            type="button"
+            className={styles.btnLimpiar}
+            onClick={limpiarBusqueda}
+            aria-label="Limpiar búsqueda"
+            title="Limpiar búsqueda"
+          >
+            ×
+          </button>
+        )}
       </div>
     </form>
   );
